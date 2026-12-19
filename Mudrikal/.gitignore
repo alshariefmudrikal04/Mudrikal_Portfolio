@@ -1,0 +1,11 @@
+# Local environment settings (never commit real credentials)
+.env
+.env.*
+!.env.example
+
+# Logs and editor / OS files
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

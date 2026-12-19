@@ -1,0 +1,2 @@
+# Internal folder: never serve these files directly.
+Require all denied

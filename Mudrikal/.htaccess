@@ -1,0 +1,12 @@
+# Hide directory listings.
+Options -Indexes
+
+# Block web access to environment files, git data, and internal folders.
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(app|database|partials)(/|$) - [F,L]
+</IfModule>
